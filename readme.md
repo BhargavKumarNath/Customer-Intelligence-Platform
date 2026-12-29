@@ -1,5 +1,7 @@
 # Customer Intelligence Platform
 
+**Case study:** [precisionmechanism.dev/projects/customer-intelligence-platform](https://precisionmechanism.dev/projects/customer-intelligence-platform)
+
 [![Python](https://img.shields.io/badge/Python-3.11%2B-blue)](https://www.python.org/)
 [![DuckDB](https://img.shields.io/badge/DuckDB-%E2%89%A51.0-yellow)](https://duckdb.org/)
 [![Polars](https://img.shields.io/badge/Polars-%E2%89%A51.0-orange)](https://www.pola.rs/)
